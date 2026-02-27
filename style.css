@@ -1,0 +1,51 @@
+#nav{
+    background-color: rgb(34, 34, 33);
+    border-radius: 2px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content:space-around;
+}
+a{
+    color: white;
+    text-decoration: none;
+}
+#Billing{
+    display: flex;
+    justify-content: space-evenly;
+}
+#info{
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+      width: 25%;  
+}
+#payment{
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    width: 25%;
+}
+img{
+    height: 0.6cm;
+    border-radius: 2px;
+}
+#but{
+    display: flex;
+    justify-content: center;
+    
+}
+button{
+    background-color: green;
+    width: 40%;
+    height: 0.5cm;
+    color: white;  
+    border-color: green;   
+}
+footer{
+    background-color: black;
+    height: 40px;
+    color: azure;
+    text-align: center;
+    padding-top: 20px;
+}
